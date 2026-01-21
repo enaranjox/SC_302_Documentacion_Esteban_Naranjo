@@ -1,2 +1,2 @@
 # SC_302_Documentacion_Esteban_Naranjo
-dd
+Esta es mi primera practica en git
